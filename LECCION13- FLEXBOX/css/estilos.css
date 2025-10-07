@@ -1,0 +1,28 @@
+h1{
+    text-align: center;
+    text-shadow: 2px 2px 2px #a8dadc;
+    color: #e63046;
+}
+div.contenedor{
+    display: flex;
+    background-color: #560bad;
+    /*flex-direction: column-reverse;*/
+    /*flex-direction: row; POR DEFAULT*/
+    /*flex-wrap: wrap; PARA QUE SE AJUSTEN LOS ELEMENTOS AL TAMAÑO DE LA PANTALLA*/
+    flex-flow: row wrap;
+    /*justify-content: flex-start; POR DEFAULT CARGADOS A LA IZQ*/
+    /*justify-content: flex-end; PARA MOVER HACIA A LA DERECHA*/
+    /*justify-content: space-between; GENERA UN ESPACIO ENTRE ELEMENTOS*/
+    justify-content: center;
+    height: 300px;
+    /*align-items: stretch; VALOR POR DEFAULT "ESTIRAR"*/
+    align-items: center; /*PARA ALINEAR LOS ELEMENTOS Y NO UTILICEN TODO EL ESPACIO DISPONIBLE EN CONTENEDOR*/
+    align-content: center;
+}
+div.contenedor > p{
+    background-color: #4895ef;
+    color: #f1faee;
+    margin: 20px;
+    padding: 15px;
+    font-size: 1.5em;
+}

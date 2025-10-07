@@ -1,0 +1,40 @@
+
+h1{
+    text-align: center;
+    color: blue;
+}
+.caja{
+    padding: 10px;
+    color: rgb(250, 250, 250);
+    width: 100px;
+    height: 50px;
+    text-align: center;
+    margin: 5px auto;
+    font-size: 10px;
+    float: left; /*Para  flotar las cajas hacia la derecha*/
+}
+
+.rojo{
+    background-color: crimson;
+}
+.rosa{
+    background-color: deeppink;
+}
+.rgb{
+    background-color: rgba(131, 56, 236);
+}
+.rgba{
+    background-color: rgba(131, 56, 236,0.5);
+}
+.hexadecimal{
+    background-color: #0091AD;
+}
+.hexa_transparencia{
+    background-color: #0090ad83;
+}
+.hsl{
+    background-color: hsl(197, 61%, 32%);
+}
+.hsl_transparencia{
+    background-color: hsla(197, 61%, 32%, 0.541);
+}

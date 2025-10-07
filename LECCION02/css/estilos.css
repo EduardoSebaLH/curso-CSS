@@ -1,0 +1,20 @@
+h1{
+    text-align: center;
+}
+.rojo{
+    border: 10px solid firebrick;
+    border-radius: 15px;
+    /*background-color: red;*/
+}
+.rosa{
+    border: 10px dashed hotpink;
+    /*background-color: rosybrown;*/
+}
+.amarillo{
+    border: 10px double yellow;
+    /*background-color: yellow;*/
+}
+.azul{
+    border: 10px dotted blue;
+    /*background-color: blue;*/
+}

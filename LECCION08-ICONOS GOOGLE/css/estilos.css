@@ -1,0 +1,10 @@
+.titulo{
+    color: blue;
+    text-align: center;
+}
+.cima{
+    color: chocolate;
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    vertical-align: bottom;
+}

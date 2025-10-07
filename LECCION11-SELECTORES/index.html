@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectores combinados en CSS</title>
+    <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body>
+    <h1>Selectores combinados en CSS</h1>
+    <div class="contenedor descendiente">
+        Selectores descendientes (en cualquier nivel interno)
+        <p>Primer reglon</p>
+        <p>Segundo reglon</p>
+        <section>
+            <p>Tercer reglon</p>
+        </section>
+    </div>
+    <div class="contenedor hijo">
+        Selectores hijo (child)
+        <p>Primer reglon</p>
+        <p>Segundo reglon</p>
+        <section>
+            <p>Tercer reglon</p>
+        </section>
+    </div>
+    <div class="contenedor adyacente">
+        Selectores adyacente (sibling)
+        <p>Primer reglon</p>
+    </div>
+    <p>Segundo reglon</p>
+    <p>Tercer reglon</p>
+    <div class="contenedor hermano">
+        Selectores hermano
+        <p>Primer reglon</p>
+    </div>
+    <p>Segundo reglon</p>
+    <p>Tercer reglon</p>
+</body>
+</html>

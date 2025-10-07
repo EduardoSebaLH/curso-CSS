@@ -1,0 +1,24 @@
+h1{
+    text-align: center;
+    color: blue;
+}
+div.contenedor{
+    width: 80%;
+    height: 20%;
+    margin: auto;
+    padding: 15px;
+    border: 3px solid red;
+    color: rgb(219, 37, 37);
+}
+div.contenedor.descendiente p{
+    background-color: cadetblue;
+}
+div.contenedor.hijo > p{
+    background-color: rgb(150, 23, 82);
+}
+div.contenedor.adyacente + p{
+    background-color: rgb(89, 238, 97);
+}
+div.contenedor.hermano ~ p{
+    background-color: rgb(206, 145, 241);
+}

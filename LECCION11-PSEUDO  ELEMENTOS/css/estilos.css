@@ -1,0 +1,41 @@
+h1{
+    color: blue;
+    text-align: center;
+}
+div.contenedor{
+    width: 30%;
+    height: 20%;
+    margin: auto;
+    border: 3px solid #a8dadc;
+    padding: 15px;
+    color: #457b9d;
+    text-align: center;
+}
+div.contenedor1{
+    width: 30%;
+    height: 20%;
+    margin: auto;
+    border: 3px solid #a8dadc;
+    padding: 15px;
+    color: #457b9d;
+    text-align: center;
+}
+div.contenedor p::selection{
+    background-color: yellowgreen;
+    color: red;
+}
+div.contenedor p::first-line{
+    font-variant: small-caps;
+    font-size: 20px;
+    color: orangered;
+}
+div.contenedor p::first-letter{
+    color: rebeccapurple;
+    font-size: 50px;
+}
+div.contenedor p::before{
+    content: "Eduardo eres precioso y hermoso -";
+}
+div.contenedor p::after{
+    content: " Eres grandioso nunca dudes de ello -";
+}

@@ -1,0 +1,16 @@
+h1{
+    text-align: center;
+    color: blue;
+}
+div{
+    padding: 10px;
+    border: 15px solid red;
+    margin: 20px;
+    background-color: brown;
+    width: 300px; /*Ancho del div, a ello se le debe sumar el ancho del padding y el border*/
+    /*outline: 10px solid yellow;*/
+    box-sizing: border-box;
+}
+p.interno{
+    margin: inherit;
+}

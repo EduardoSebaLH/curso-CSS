@@ -1,0 +1,29 @@
+html{
+    height: auto;
+    min-height: 100%; /*PARA HACER QUE EL FONDO CUBRA TODA LA PANTALLA Y NO SE REPITA*/
+}
+body{
+    /*background: linear-gradient(#f72585,#3a0c03); POR DEFAULT DE ARRIBA HACIA ABAJO*/
+    /*background: linear-gradient(to right,#f72585,#3a0c03); PARA DIFUMINAR DE IZQ A DER*/
+    /*background: linear-gradient(#24404d,#6dbff1,black); APLICANDO 3 COLORES*/
+    /*background: linear-gradient(to bottom right, #f72585,#3a0c03); DE ABAJO HACIA LA DERECHA*/
+    /*background: linear-gradient(145deg,#6dbff1,black); MUY SIMILAR AL EFECTO ANTERIOR EFECTO EN DIAGONAL*/
+    background: radial-gradient(circle, #0d47a1, #42a5f5);
+    color: #f0c6d9;
+}
+h1{
+    text-align: center;
+}
+
+div.contenedor{
+    width: 30%;
+    height: 20%;
+    margin: auto;
+    border: 3px solid #a8dadc;
+    padding: 15px;
+    color: #457b9d;
+    text-align: center;
+}
+.imagen{
+    width: 100%;
+}

@@ -1,0 +1,29 @@
+h1{
+    text-align: center;
+    color: forestgreen;
+}
+div.contenedor{
+    width: 30%;
+    height: 20%;
+    margin: auto;
+    border: 3px solid blueviolet;
+    padding: 15px;
+    color: blue;
+    text-align: center;
+}
+div.contenedor:hover{
+    background-color: aqua;
+    color: brown;
+}
+div.contenedor.oculto p{
+    display: none;
+}
+div.contenedor.oculto:hover p{
+    display: block;
+    background-color: rgb(31, 59, 95);
+    color: aqua;
+    padding: 15px;
+}
+div.contenedor.primero p:first-child{
+    font-variant: small-caps;
+}

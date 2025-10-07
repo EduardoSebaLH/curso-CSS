@@ -1,0 +1,14 @@
+h1{
+    text-align: center;
+    color: green;
+}
+.contenedor{
+    border: 3px solid gold;
+    width: 30%;
+    height: 100px;
+    margin: auto;
+    /*overflow: visible; Propiedad por defecto*/
+    /*overflow: hidden; Lo que se desborda se oculta*/
+    /*overflow: scroll; Se agrega caja de scrol a la caja de texto*/
+    overflow: auto;
+}
